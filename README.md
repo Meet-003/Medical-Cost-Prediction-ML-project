@@ -1,6 +1,6 @@
 # 💊 Medical Cost Prediction using Machine Learning
 
-This project predicts **medical insurance costs** based on personal and health-related features using a **Linear Regression model**.
+This Internship project predicts **medical insurance costs** based on personal and health-related features using a **Linear Regression model**.
 
 ---
 
@@ -17,7 +17,7 @@ This project builds a machine learning model that estimates **insurance charges*
 - **sex** – Gender  
 - **bmi** – Body Mass Index  
 - **children** – Number of dependents  
-- **smoker** – Smoking status 🚨  
+- **smoker** – Smoking status   
 - **region** – Residential area  
 - **charges** – Medical insurance cost (Target Variable)
 
@@ -83,7 +83,7 @@ This project builds a machine learning model that estimates **insurance charges*
 
 ## 🛠️ Tech Stack
 
-- Python 🐍  
+- Python   
 - Pandas, NumPy  
 - Matplotlib, Seaborn  
 - Scikit-learn  
